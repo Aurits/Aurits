@@ -1,24 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" role="img" aria-labelledby="t">
-  <title id="t">A request passing through interface, services, models and data, all running on infrastructure</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="236" viewBox="0 0 640 236" role="img" aria-labelledby="t">
+  <title id="t">An interface calls services. Services call models, which may be slow or wrong, and data, which may be unexpected. Everything runs on infrastructure.</title>
   <style>
-    text { font: 600 25px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; text-anchor: middle; fill: #fff }
+    text { font: 600 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; text-anchor: middle; fill: #fff }
+    .note { font-size: 19px; font-weight: 400; fill: #6e7781 }
     .line { stroke: #6e7781; stroke-width: 2; fill: none }
     .node { fill: #57606a }
-    @media (prefers-reduced-motion: reduce) { .request { display: none } }
+    .dot { fill: #2f81f7 }
+    @media (prefers-reduced-motion: reduce) { .dot { display: none } }
   </style>
-  <path class="line" d="M84 33H756"/>
-  <path class="line" stroke-dasharray="3 5" d="M84 66V120M308 66V120M532 66V120M756 66V120"/>
-  <circle class="request" cx="84" cy="33" r="6" fill="#2f81f7">
-    <animate attributeName="cx" values="84;756;84" dur="9s" repeatCount="indefinite"/>
-  </circle>
-  <rect class="node" x="0" y="1" width="168" height="64" rx="8"/>
-  <rect class="node" x="224" y="1" width="168" height="64" rx="8"/>
-  <rect x="448" y="1" width="168" height="64" rx="8" fill="#1f6feb"/>
-  <rect class="node" x="672" y="1" width="168" height="64" rx="8"/>
-  <text x="84" y="42">Interface</text>
-  <text x="308" y="42">Services</text>
-  <text x="532" y="42">Models</text>
-  <text x="756" y="42">Data</text>
-  <rect class="line" x="1" y="121" width="838" height="53" rx="8"/>
-  <text x="420" y="156" style="fill:#6e7781">Infrastructure</text>
+  <path class="line" d="M130 75H180M310 36H510M310 114H510"/>
+  <circle class="dot" cx="310" cy="36" r="5"><animate attributeName="cx" values="310;510;310" dur="10s" repeatCount="indefinite"/></circle>
+  <circle class="dot" cx="310" cy="114" r="5"><animate attributeName="cx" values="310;510;310" dur="4s" repeatCount="indefinite"/></circle>
+  <rect class="node" x="0" y="0" width="130" height="150" rx="8"/>
+  <rect class="node" x="180" y="0" width="130" height="150" rx="8"/>
+  <rect x="510" y="0" width="130" height="66" rx="8" fill="#1f6feb"/>
+  <rect class="node" x="510" y="84" width="130" height="66" rx="8"/>
+  <rect class="node" x="0" y="176" width="640" height="60" rx="8"/>
+  <text x="65" y="83">Interface</text>
+  <text x="245" y="83">Services</text>
+  <text x="575" y="41">Models</text>
+  <text x="575" y="125">Data</text>
+  <text x="320" y="214">Infrastructure</text>
+  <text class="note" x="410" y="22">slow or wrong?</text>
+  <text class="note" x="410" y="100">unexpected?</text>
 </svg>
