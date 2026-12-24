@@ -1,174 +1,87 @@
-<div align="center">
+# Hey, I'm Ambrose Alanda
 
-# 👋 Hey there, I'm Ambrose Alanda
-### 🚀 Software Engineer | AI Innovator | Digital Architect
+**Software Engineer | AI/ML | Backend & Cloud Systems**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=FF6B6B&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Building+the+future+with+code;AI+%7C+Full-Stack+%7C+Cloud+Expert;From+Uganda+🇺🇬+to+the+world+🌍" alt="Typing SVG" />
+I build software systems at the intersection of AI, backend engineering and infrastructure. I'm based in Kampala, Uganda, and graduated from Makerere University in 2026 with a BSc in Software Engineering.
 
-![Profile Views](https://komarev.com/ghpvc/?username=aurits&color=FF6B6B&style=flat-square&label=Profile+Views)
-[![GitHub followers](https://img.shields.io/github/followers/aurits?label=Follow&style=flat-square&color=4ECDC4&logo=github)](https://github.com/aurits)
+I like both halves of AI work: getting a model to do something useful, and building the API, data layer, deployment and interface that let people use it.
 
-</div>
+[LinkedIn](https://www.linkedin.com/in/ambrose-alanda-b938b0243) &nbsp;·&nbsp; [Email](mailto:alandaambrose@gmail.com) &nbsp;·&nbsp; [X](https://x.com/Ambrose_Alanda)
 
----
+## How I think about engineering
 
-## 🎯 What Drives Me
+I start with the problem and choose the technology afterwards. A model, a service or a database is only one part of a system, and the difficult questions tend to sit between the parts: what happens when inference is slow, when a job fails halfway, or when the data isn't what the code expected.
 
-```typescript
-interface Developer {
-  name: string;
-  location: string;
-  currentFocus: string[];
-  lifePhilosophy: string;
-  funFact: string;
-}
+So I care about clear design, software that others can maintain, and using AI where it does the job better than something simpler would.
 
-const ambrose: Developer = {
-  name: "Ambrose Alanda",
-  location: "Kampala, Uganda 🇺🇬",
-  currentFocus: [
-    "🤖 AI/ML Model Development",
-    "☁️ Cloud-Native Solutions", 
-    "🌐 Full-Stack Innovation",
-    "👥 Tech Community Building"
-  ],
-  lifePhilosophy: "Code with purpose, innovate with impact",
-  funFact: "I debug code better with coffee ☕ and Afrobeats 🎵"
-};
-```
+## Areas of focus
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>AI &amp; Machine Learning</h3>
+      <p>Taking models from training to something an application can depend on.</p>
+      <p><sub>Computer vision · Deep learning · Training and fine-tuning · LLM integration · Generative AI · Inference and deployment</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Backend &amp; Systems</h3>
+      <p>Services with clear contracts, sound data models and predictable failure behaviour.</p>
+      <p><sub>Go · Python · REST APIs · WebSockets · Distributed workflows · Database-driven applications</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Full-Stack Development</h3>
+      <p>Interfaces that make the system behind them easy to use.</p>
+      <p><sub>React · Next.js · TypeScript · JavaScript · Modern web applications</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Cloud &amp; Infrastructure</h3>
+      <p>Repeatable environments and deployments that hold no surprises.</p>
+      <p><sub>Docker · Kubernetes · Google Cloud · AWS · Terraform · CI/CD · Linux</sub></p>
+    </td>
+  </tr>
+</table>
 
-### 💫 Currently Working On
-🔬 **AI-Powered Healthcare Solutions** | 🌍 **Open Source Contributions** | 📱 **Mobile-First Web Apps**
+## Technology
 
-</div>
+The tools I work with and keep learning.
 
----
+| Area | Tools |
+|:--|:--|
+| **Languages** | ![Go](https://img.shields.io/badge/Go-30363d?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=white) |
+| **Backend** | ![Django](https://img.shields.io/badge/Django-30363d?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-30363d?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-30363d?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30363d?style=flat-square&logo=postgresql&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-30363d?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-30363d?style=flat-square&logo=nextdotjs&logoColor=white) |
+| **AI/ML** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-30363d?style=flat-square&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-30363d?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-30363d?style=flat-square&logo=huggingface&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-30363d?style=flat-square&logo=opencv&logoColor=white) |
+| **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-30363d?style=flat-square&logo=kubernetes&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-30363d?style=flat-square&logo=googlecloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-30363d?style=flat-square) ![Terraform](https://img.shields.io/badge/Terraform-30363d?style=flat-square&logo=terraform&logoColor=white) |
 
-## ⚡ Tech Arsenal
+## What I'm exploring
 
-<div align="center">
+- **Dependable AI features:** designing around models that are sometimes slow, costly or wrong.
+- **LLM and multimodal integration:** connecting language, image and structured data inside ordinary applications.
+- **Inference infrastructure:** packaging, serving and scaling models without overbuilding.
+- **Distributed processing:** queues, workers and scheduling for heavy workloads.
+- **Developer tooling:** shortening the path from an idea to a running, tested change.
 
-### 🎨 Frontend Mastery
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+## Principles in practice
 
-### ⚙️ Backend Power
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+| Principle | What it means when I'm building |
+|:--|:--|
+| **Think in systems** | Follow a request from end to end before optimising any one part of it. |
+| **Build for real users** | Account for slow networks, small screens and unexpected input. |
+| **Prefer clarity** | Add complexity when a requirement calls for it, and not before. |
+| **Design for reliability** | Decide on timeouts, retries and logging alongside the feature itself. |
+| **Learn by experiment** | Build a small version, measure it, then decide. |
 
-### 🧠 AI/ML Toolkit
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+## Activity
 
-### ☁️ Cloud & DevOps
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D0?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+[![Ambrose's GitHub contribution totals and streaks](https://streak-stats.demolab.com?user=Aurits&hide_border=true&disable_animations=true&background=00000000&ring=6e7781&fire=6e7781&stroke=6e7781&currStreakNum=6e7781&sideNums=6e7781&currStreakLabel=6e7781&sideLabels=6e7781&dates=6e7781)](https://github.com/Aurits)
 
-</div>
+## Get in touch
 
----
+I'm most curious about the point where a promising demo has to become software people can rely on. If you're working on something useful and are stuck somewhere around there, I'd enjoy hearing about it.
 
-## 📈 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=aurits&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=FF6B6B&icon_color=4ECDC4&text_color=FFFFFF" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aurits&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B6B&text_color=FFFFFF" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aurits&theme=radical&hide_border=true&background=0D1117&stroke=FF6B6B&ring=4ECDC4&fire=FFE66D&currStreakLabel=FFFFFF" alt="GitHub Streak" />
-</div>
-
----
-
-## 🌟 Featured Projects
-
-<div align="center">
-
-| 🏆 Project | 🛠️ Tech Stack | ⭐ Impact |
-|------------|---------------|-----------|
-| **🩺 AI Skin Diagnosis** | TensorFlow, React, FastAPI | 85% accuracy, 1000+ users |
-| **📧 UniMail Mobile** | React Native, Node.js | 5000+ student users |
-| **🏢 SME ERP Suite** | Django, PostgreSQL, Docker | 10+ hours saved monthly |
-| **🤖 ML Pipeline Framework** | Python, Kubernetes, MLflow | Open source, 50+ stars |
-
-</div>
-
-```python
-class ProjectShowcase:
-    def __init__(self):
-        self.featured_project = {
-            "name": "AI-Powered Skin Health Analyzer",
-            "description": "CNN-based mobile app for dermatological screening",
-            "tech_stack": ["TensorFlow", "React Native", "FastAPI", "Azure"],
-            "metrics": {
-                "accuracy": "85%",
-                "users": "1000+",
-                "processing_time": "<3s"
-            },
-            "impact": "Making healthcare accessible in rural Uganda"
-        }
-    
-    def get_innovation_score(self):
-        return "🚀 High Impact | 🌍 Social Good | 🏆 Award Winner"
-```
-
----
-
-## 🎯 What's Next?
-
-<div align="center">
-
-### 🔮 2025 Goals
-- 🌟 Launch 3 open-source AI tools
-- 🎤 Speak at 5 tech conferences  
-- 🤝 Mentor 50+ developers
-- 📚 Complete Advanced ML Specialization
-
-### 💡 Current Learning
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-
-</div>
-
----
-
-## 🤝 Let's Build Something Amazing Together
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alandaambrose@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4ECDC4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ambrose-alanda-b938b0243)
-[![Twitter](https://img.shields.io/badge/Twitter-FFE66D?style=for-the-badge&logo=twitter&logoColor=black)](https://twitter.com/aurits)
-[![Portfolio](https://img.shields.io/badge/Portfolio-45B7D1?style=for-the-badge&logo=google-chrome&logoColor=white)](#)
-
-### 💬 Fun Ways to Reach Me
-🌍 **Based in Kampala** | 🕐 **UTC+3** | 💼 **Open to collaborations** | 🎯 **Always learning**
-
-</div>
-
----
-
-<div align="center">
-
-### 🎨 "Code is poetry, bugs are just misplaced semicolons" 
-#### Thanks for stopping by! ⭐ Star some repos if you find them interesting!
-
-<img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-
----
-
-*Last updated: June 2025 | Made with ❤️ and lots of ☕*
-
-</div>
+- **Email:** [alandaambrose@gmail.com](mailto:alandaambrose@gmail.com)
+- **LinkedIn:** [ambrose-alanda](https://www.linkedin.com/in/ambrose-alanda-b938b0243)
+- **X:** [@Ambrose_Alanda](https://x.com/Ambrose_Alanda)
+- **GitHub:** [@Aurits](https://github.com/Aurits)
