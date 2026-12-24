@@ -4,7 +4,7 @@ I'm a software engineer building systems where AI, backend and cloud infrastruct
 
 Kampala, Uganda &nbsp;·&nbsp; BSc Software Engineering, Makerere University, 2026
 
-[Email](mailto:alandaambrose@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ambrose-alanda-b938b0243) &nbsp;·&nbsp; [X](https://x.com/Ambrose_Alanda)
+[Email](mailto:alandaambrose@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ambrose-alanda-b938b0243) &nbsp;·&nbsp; [X](https://x.com/aurits10)
 
 ## The parts, and what sits between them
 
